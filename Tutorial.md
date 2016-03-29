@@ -10,6 +10,8 @@ Razor AHRS v1.4.2 &mdash; *See the [Changelog](Changelog)*
 * [Using the tracker](Tutorial#using-the-tracker)
 * [Writing your own code to read from the tracker](Tutorial#writing-your-own-code-to-read-from-the-tracker)
 * [Mathematical background and firmware internals](Tutorial#mathematical-background-and-firmware-internals)
+* [Troubleshooting](Tutorial#troubleshooting)
+* [Donation](Tutorial#donation)
 
 Intro
 -----
@@ -422,6 +424,15 @@ The most common problem is that the serial port is not set correctly. To fix thi
 ### Anything else
 
 Have a look at the [Issues Page](https://github.com/ptrbrtz/razor-9dof-ahrs/issues).
+
+Donation
+--------
+
+If the code and the tutorial helped you and you'd like to buy me a beer to say thanks, I'll be happy and say cheers!
+
+PayPal:
+
+[![](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=DRK57JRQAVLKC)
 
 
 
