@@ -20,7 +20,7 @@ Intro
 * Robots
 * UAVs and autonomous vehicles
 * Image stabilization systems
-* Head-tracking, e.g. for binaural audio applications (the [SoundScapeRenderer](http://spatialaudio.net/ssr/) - a spatial audio reproduction tool - has *Razor AHRS* support built in)
+* Head-tracking, e.g. for binaural audio applications (The [SoundScapeRenderer](http://spatialaudio.net/ssr/) - a spatial audio reproduction tool - has *Razor AHRS* support built in. My [Android Mobile Dynamic Binaural Synthesis](https://github.com/ptrbrtz/android-dynamic-binaural-synthesis) project is using the tracker as well.)
 
 Watch a demo video:
 
@@ -432,7 +432,7 @@ If the code and the tutorial helped you and you'd like to buy me a beer to say t
 
 PayPal:
 
-[![](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=DRK57JRQAVLKC)
+[![](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=KNQHN837SKX8Q)
 
 
 
